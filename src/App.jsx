@@ -219,6 +219,19 @@ class App extends Component {
                             <a
                               target="_blank"
                               rel="noopener noreferrer"
+                              href="https://www.flexchords.com"
+                            >
+                              FlexChords{" "}
+                              <FontAwesomeIcon
+                                className="external-icon"
+                                icon={faExternalLinkAlt}
+                              />
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              target="_blank"
+                              rel="noopener noreferrer"
                               href="https://www.naadanchords.com"
                             >
                               Naadan Chords{" "}
